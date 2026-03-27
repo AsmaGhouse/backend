@@ -11,5 +11,5 @@ app.use(express.json());
 app.use('/api/v1', products);
 app.use('/api/v1', orders);
 app.listen(process.env.PORT, () => {
-    console.log(`Server is running on port ${process.env.PORT} in ${process.env.NODE_ENV} mode`);
+    console.log(`Server listening on port ${process.env.PORT} in ${process.env.NODE_ENV} mode. DB_URI is ${process.env.DB_URI}`);
 });

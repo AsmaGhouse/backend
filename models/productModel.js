@@ -1,46 +1,19 @@
 const mongoose = require("mongoose");
 
 const productSchema = new mongoose.Schema({
-    name: {
-        type: String,
-        required: [true, "Please enter product name"],
-        trim: true,
-        maxLength: [100, "Product name cannot exceed 100 characters"]
-    },
-    price: {
-        type: Number,
-        default: 0.0
-    },
-    description: {
-        type: String,
-        required: [true, "Please enter product description"]
-    },
-    ratings: {
-        type: Number,
-        default: 0
-    },
+    name: String,
+    price: Number,
+    description: String,
+    ratings: Number,
     images: [
         {
-            image: {
-                type: String,
-                required: true
-            }
+            image: String
         }
     ],
-    category: {
-        type: String,
-        required: [true, "Please select category for this product"]
-    },
-    stock: {
-        type: Number,
-        required: [true, "Please enter product stock"],
-        maxLength: [20, "Product stock cannot exceed 20"],
-        default: 0
-    },
-    numReviews: {
-        type: Number,
-        default: 0
-    },
+    category: String,
+    seller: String,
+    stock: Number,
+    numReviews: Number,
     createdAt: {
         type: Date,
         default: Date.now
